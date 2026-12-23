@@ -2,7 +2,7 @@
 
 I test how LLM agents behave under attack, and I publish corrections when my own measurements turn out wrong.
 
-Independent researcher in LLM security and evaluation. M.S. in Applied Data Science, USC, 2025. **Looking for Research Engineer roles.**
+Independent researcher in LLM security and evaluation. M.S. in Applied Data Science, USC, 2025. **Open to Research Engineer, Applied AI Research Engineer and Forward Deployed Engineer roles.**
 
 [Portfolio](https://chunduri-aditya.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/chunduriaditya/)
 
