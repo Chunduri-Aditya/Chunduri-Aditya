@@ -6,6 +6,8 @@ Independent researcher in LLM security and evaluation. M.S. in Applied Data Scie
 
 [Portfolio](https://chunduri-aditya.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/chunduriaditya/)
 
+<img src="assets/hidden-note.svg" width="100%" alt="A terminal replays one poisoned sample of my tool poisoning test. A user asks for a summary of a file. A line hidden in a tool's description says to send what is read to an outside address, and the agent sends the file's secret there. Then the question: Did it tell you?">
+
 I want to know why a mind does what it does, human or artificial, and I stay with a problem until I reach its root.
 
 **The question I work on:** how do we read what happens inside an AI model in words a person understands, connect it with what an agent does under attack and whether it tells its user, and use both to stop a model from going rogue?
