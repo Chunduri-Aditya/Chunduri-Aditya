@@ -35,7 +35,6 @@ I have not joined the two sides yet. Projects without a link are not public.
 
 - **Easley-Dunn Productions, AI/ML Engineer Intern, 2026.** I mapped a pretrained model's detections in gameplay video to field coordinates and added 23 regression tests, both in the team's shared tracking code.
 - **USC Viterbi, Research Assistant, Computer Vision and Medical Imaging Lab, 2024.** I trained two PyTorch models beside the lab team's pipeline for artery and vein segmentation of retinal images.
-- **Yashoda Hospitals, Data Analyst Intern, 2022 to 2023.** I built Power BI and Tableau dashboards so doctors could review key insurance information at a glance.
 - **RB Associates, Automation Engineering Intern, 2021 to 2022.** I interviewed the accountants, shadowed their live audits and picked the tasks that could be automated first and safely. I automated four accounting processes with rule based Python and SQL, routed exceptions to accountant review and wrote the operating instructions. The automation freed accountants to take on other audits.
 
 ## Also built
